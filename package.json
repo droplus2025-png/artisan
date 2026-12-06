@@ -1,0 +1,13 @@
+{
+  "name": "meknes-artisans",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Location-based artisan directory for Meknes (AR/FR) on Supabase + PostGIS",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/dev-server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:sql": "bash tests/run-sql.sh"
+  }
+}
